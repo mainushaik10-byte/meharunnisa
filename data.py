@@ -1,0 +1,122 @@
+BOOKS = [
+    {
+        "id": 1,
+        "title": "Clean Code",
+        "author": "Robert Martin",
+        "genre": "tech",
+        "price": 899.0,
+        "year": 2008,
+        "in_stock": True,
+        "tags": ["craft", "best-practices"],
+        "publisher": {"name": "Pearson", "country": "USA"},
+        "discount": None
+    },
+    {
+        "id": 2,
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "genre": "tech",
+        "price": 750.5,
+        "year": 1999,
+        "in_stock": True,
+        "tags": ["career"],
+        "publisher": {"name": "Addison-Wesley", "country": "USA"},
+        "discount": 10
+    },
+    {
+        "id": 3,
+        "title": "Sapiens",
+        "author": "Yuval Harari",
+        "genre": "history",
+        "price": 599.0,
+        "year": 2011,
+        "in_stock": False,
+        "tags": ["anthropology"],
+        "publisher": {"name": "Harper", "country": "UK"},
+        "discount": None
+    },
+    {
+        "id": 4,
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "genre": "fiction",
+        "price": 299.0,
+        "year": 1988,
+        "in_stock": True,
+        "tags": [],
+        "publisher": {"name": "HarperOne", "country": "USA"},
+        "discount": 5
+    },
+    {
+        "id": 5,
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "genre": "self-help",
+        "price": 450.0,
+        "year": 2018,
+        "in_stock": True,
+        "tags": ["habits"],
+        "publisher": {"name": "Penguin", "country": "USA"},
+        "discount": None
+    },
+    {
+        "id": 6,
+        "title": "Rich Dad Poor Dad",
+        "author": "Robert Kiyosaki",
+        "genre": "finance",
+        "price": 399.0,
+        "year": 1997,
+        "in_stock": True,
+        "tags": ["money"],
+        "publisher": {"name": "Plata", "country": "USA"},
+        "discount": 10
+    },
+    {
+        "id": 7,
+        "title": "Wings of Fire",
+        "author": "APJ Abdul Kalam",
+        "genre": "biography",
+        "price": 350.0,
+        "year": 1999,
+        "in_stock": True,
+        "tags": ["inspiration"],
+        "publisher": {"name": "Universities Press", "country": "India"},
+        "discount": None
+    },
+    {
+        "id": 8,
+        "title": "Think and Grow Rich",
+        "author": "Napoleon Hill",
+        "genre": "self-help",
+        "price": 500.0,
+        "year": 1937,
+        "in_stock": False,
+        "tags": ["success"],
+        "publisher": {"name": "Ralston Society", "country": "USA"},
+        "discount": 5
+    },
+    {
+        "id": 9,
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "genre": "tech",
+        "price": 650.0,
+        "year": 2019,
+        "in_stock": True,
+        "tags": ["python", "programming"],
+        "publisher": {"name": "No Starch Press", "country": "USA"},
+        "discount": None
+    },
+    {
+        "id": 10,
+        "title": "The Guide",
+        "author": "R K Narayan",
+        "genre": "fiction",
+        "price": 280.0,
+        "year": 1958,
+        "in_stock": True,
+        "tags": ["novel"],
+        "publisher": {"name": "Indian Thought", "country": "India"},
+        "discount": 5
+    }
+]
